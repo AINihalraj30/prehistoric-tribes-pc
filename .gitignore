@@ -1,0 +1,25 @@
+# Bring-Your-Own-Game assets & generated outputs (NEVER commit)
+*.jar
+*.exe
+*.pdb
+*.zip
+TranspiledGame.cs
+/icon.ico
+
+# Generated build / runtime folders
+/build/
+/dist/
+/saves/
+/assets_hd/
+/assets_original/
+/assets_to_upscale/
+/extracted_jar/
+/_archive/
+
+# IDE / OS
+.vs/
+bin/
+obj/
+*.user
+Thumbs.db
+.DS_Store
